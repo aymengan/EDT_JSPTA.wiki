@@ -1,0 +1,1 @@
+![Insert shop floor](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/Insert%20shop%20floor.gif)
