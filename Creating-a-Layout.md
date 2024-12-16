@@ -5,6 +5,9 @@ There are many predefined layouts available under **Assets/Scenes**, however, if
 
 ![Delete Children](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/delete%20children.png)
 
+* Prefabs can be found under **Assets/Prefabs**
+* Insert a new Shop Floor as a child game object of FAS and resize it to the desired dimensions
+
 ![Insert shop floor](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/Insert%20shop%20floor.gif)
 
 ![Resize shop floor](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/resize%20shop%20floor.gif)
