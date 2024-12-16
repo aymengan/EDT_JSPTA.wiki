@@ -1,3 +1,8 @@
+There are many predefined layouts available under **Assets/Scenes**, however, if you want to create your own layout, you can follow the following steps:
+
+* Open the **Sample JSPTA** scene under **Assets/Scenes**
+* Delete all child game objects of **FAS**
+
 ![Delete Children](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/delete%20children.png)
 
 ![Insert shop floor](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/Insert%20shop%20floor.gif)
