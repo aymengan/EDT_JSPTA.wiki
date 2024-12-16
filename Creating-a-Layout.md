@@ -20,10 +20,13 @@
 
 ![Insert and configure AGV](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/insert%20and%20configure%20agv.gif)
 
-![Configure NavMesh Agent (First)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20navmesh%20agent.png)
+![Configure NavMesh agent (First)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20navmesh%20agent.png)
 
-![Configure NavMesh Agent (Second)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20navmesh%20agent%202.png)
+![Configure NavMesh agent (Second)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20navmesh%20agent%202.png)
 
+![Configure RL agent](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20rl%20agent.png)
 
+![Bake mesh (first)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/bake%20mesh.png)
 
+![Bake mesh (second)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/bake%20mesh%202.png)
 
