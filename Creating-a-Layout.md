@@ -6,3 +6,24 @@
 
 ![Set origin FASInfo](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20fasinfo%20origin.gif)
 
+![Set number of workstations in FASInfo](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20fasinfo%20number%20of%20workstations.png)
+
+![Insert geofences](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/insert%20geofences.gif)
+
+![Add NavMesh obstacle workstation.png](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/workstation%20-%20add%20navmesh%20obstacle.png)
+
+![Configure NavMesh obstacle workstation.png](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/workstation%20-%20configure%20navmesh%20obstacle.png)
+
+![Configure delivery script](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20delivery%20script.png)
+
+![Configure product script](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20product%20script.png)
+
+![Insert and configure AGV](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/insert%20and%20configure%20agv.gif)
+
+![Configure NavMesh Agent (First)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20navmesh%20agent.png)
+
+![Configure NavMesh Agent (Second)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20navmesh%20agent%202.png)
+
+
+
+
