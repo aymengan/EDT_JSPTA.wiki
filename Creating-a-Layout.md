@@ -29,24 +29,39 @@ There are many predefined layouts available under **Assets/Scenes**, however, if
 
 * Insert the workstations child game objects of **FAS**, place them onto the ground, and scale them like you want them to be. The scaling of the workstations in **Sample JSPTA** provides good default values
 * HINT: If you press **CONTROL + Shift** while simultaneously dragging the object towards the ground you will automatically stop once you hit the ground
-
+* Add a custom NavMesh Obstacle to the Workstations to set the distance with which the agents will try to avoid collisions with workstations. Within our work, we used a **2x4x1.5** Obstacle with the Carve option enabled, and our workstations were scaled to **0.5x0.3x0.5**.
+ 
 ![Add NavMesh obstacle workstation.png](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/workstation%20-%20add%20navmesh%20obstacle.png)
 
 ![Configure NavMesh obstacle workstation.png](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/workstation%20-%20configure%20navmesh%20obstacle.png)
 
+* Insert the delivery stations as child game objects of **FAS**. Assign each delivery station a unique positive integer ID starting from 1. 
+
 ![Configure delivery script](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20delivery%20script.png)
+
+* Insert the products as child game objects of **FAS**. Assign each product a unique positive integer ID starting from 1.
 
 ![Configure product script](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20product%20script.png)
 
+* Insert the AGVs as child game objects of FAS. Every AGV must have a unique ID starting with 0. You must reference, i.e. drag the **Multi Agent Controller** script in the **FAS** game object to the **controller** attribute of the AGVs within the **JSSP Multi Agent** that is attached to them.
+
 ![Insert and configure AGV](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/insert%20and%20configure%20agv.gif)
+
+For each AGV, set the NavMesh properties for collison avoidance (quality, priority) properly. Especially focus on giving each agent a different priority for collision avoidance.
 
 ![Configure NavMesh agent (First)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20navmesh%20agent.png)
 
 ![Configure NavMesh agent (Second)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20navmesh%20agent%202.png)
 
+* Adjust the input and output sizes of the network. Given a configuration with **n** products, **m** workstations and **k** agents, the input size and output size are **2n+2m(n+1)+k-1** and **n+1** respectively. Also, ensure that each AGV has the same Team ID.
+
 ![Configure RL agent](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20rl%20agent.png)
 
+* Bake the Mesh. You can click on **Window/AI/Navigation** on **Bake**
+
 ![Bake mesh (first)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/bake%20mesh.png)
+
+Alternatively, you can click on the FAS game object and bake in the inspector
 
 ![Bake mesh (second)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/bake%20mesh%202.png)
 
