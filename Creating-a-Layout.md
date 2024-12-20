@@ -66,3 +66,5 @@ Alternatively, you can click on the FAS game object and bake in the inspector
 
 ![Bake mesh (second)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/bake%20mesh%202.png)
 
+You have now successfully created a new layout. For reuse, it is recommended to save it as a **Scene**.
+
