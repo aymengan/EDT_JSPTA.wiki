@@ -9,3 +9,7 @@
 2. Create a Conda environment with a supported Python version
 3. Install [PyTorch](https://pytorch.org/get-started/locally/) in the environment. For GPU support during training, choose the CUDA version.
 4. Install [ML-Agents](https://pypi.org/project/mlagents/)
+5. You can check whether CUDA availability is present using:
+`import torch
+print(torch.cuda.is_available())
+`
