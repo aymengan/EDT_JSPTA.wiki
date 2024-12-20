@@ -1,1 +1,11 @@
-WIP
+# Unity
+* Unity is used as a simulation environment for our project.
+* Download the [Unity Hub](https://unity.com/de/unity-hub) and open the **Environment** folder using it. The **Unity Hub** will automatically recommend you a suggested version and guide you toward a successful installation.
+
+# Unity ML-Agents
+* To use Unity as a simulation environment for training Reinforcement Learning (RL) agents, the installation of the Python package **_mlagents-learn_** is required. The Python package **_mlagents-learn_** processes the state-action-reward-state information and trains a policy that, given a state, maximizes the estimated cumulated reward over time.
+1. Check which Python versions are supported by the newest version of [ML-Agents](https://pypi.org/project/mlagents/)
+2. Check which Python versions are supported by the newest version of [PyTorch](https://pytorch.org/get-started/locally/)
+2. Create a Conda environment with a supported Python version
+3. Install [PyTorch](https://pytorch.org/get-started/locally/) in the environment. For GPU support during training, choose the CUDA version.
+4. Install [ML-Agents](https://pypi.org/project/mlagents/)
