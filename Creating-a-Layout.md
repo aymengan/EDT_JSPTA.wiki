@@ -1,19 +1,20 @@
 There are many predefined layouts available under **Assets/Scenes**, however, if you want to create your own layout, you can follow the following steps:
 
 * Open the **Sample JSPTA** scene under **Assets/Scenes**
-* Delete all child game objects of **FAS**
+* Delete all child game objects of **FAS** (marked in blue on the left side):
 
 ![Delete Children](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/delete%20children.png)
 
 * Prefabs can be found under **Assets/Prefabs**
-* Insert a new Shop Floor as a child game object of FAS and resize it to the desired dimensions
+* Insert a new **Shop Floor** as a child game object of **FAS** and resize it to the desired dimensions in the following way:
 
 ![Insert shop floor](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/Insert%20shop%20floor.gif)
 
 * The resizing of the dimensions of a game object can be performed in the following way:
-* They appear slightly above the ground in the air by default, that’s not an issue
 
 ![Resize shop floor](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/resize%20shop%20floor.gif)
+
+* They appear slightly above the ground in the air by default, that’s not an issue
 
 * Set the **Origin** game object in the **FASinfo** script to the **Origin** child game object of the **Shop Floor**.
 
