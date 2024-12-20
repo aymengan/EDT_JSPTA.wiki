@@ -1,7 +1,17 @@
+* Set the speed of the AGVs in the **FASInfo** script of the **FAS** game object. Don’t set them in the AGV game objects. This will have no effect. All AGVs get the speed value from **FASinfo** centrally, to avoid having to set the same value for every AGV repeatedly … Every global setting in **FASinfo** takes priority over every local setting.
+
 ![Set speed macontroller](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/macontroller%20configure%20speed.png)
+
+* Duplicate the layout, such that we have 25 **FAS** layouts. All layouts should have the same job seed and the same machine seed.
 
 ![Duplicate and configure seeds](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20job%20seed%20machine%20seed.png)
 
+* Rebake the NavMesh globally and within each **FAS** layout as introduced before
+
+* If you want to train faster using higher timescales **(>1)**, you can set the time scale under **Edit/Project Settings/Time/Time Scale**
+
 ![Set time scale](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20time%20scale.png)
+
+* Keep in mind, that if you train using higher timescales we cannot use **NavMesh** directly for position updates anymore. Instead, we have to take the  **NavMesh** path and update the position according to the path and the time that has passed manually. To do that, you have to enable **Training Mode** under **FASinfo** for **_every_ FAS layout**.
 
 ![Training mode](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20training%20mode.png)
