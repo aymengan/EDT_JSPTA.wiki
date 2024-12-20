@@ -1,5 +1,7 @@
 # Configuring the Training parameters
 * We recommend defining all training and simulation parameters in the file _configuration.yaml_
+* For each performed training run, the configuration file is present in the repository under **todo**
+* For understanding the meaning behind each parameter, you can consider this [overview](https://unity-technologies.github.io/ml-agents/Training-Configuration-File/)
 
 # Training a Layout using the Unity Editor
 
