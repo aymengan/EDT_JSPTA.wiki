@@ -1,3 +1,6 @@
+# Configuring the Training parameters
+* We recommend defining all training and simulation parameters in the file _configuration.yaml_
+
 # Training a Layout using the Unity Editor
 
 * Ensure that you have a Python environment set up where **mlagents-learn** is installed.
