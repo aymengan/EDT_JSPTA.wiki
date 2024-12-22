@@ -2,10 +2,6 @@
 
 ![Set speed macontroller](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/macontroller%20configure%20speed.png)
 
-* Duplicate the layout, such that we have 25 **FAS** layouts. All layouts should have the same job seed and the same machine seed.
-
-![Duplicate and configure seeds](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20job%20seed%20machine%20seed.png)
-
 * Rebake the NavMesh globally and within each **FAS** layout as introduced before
 
 * If you want to train faster using higher timescales **(>1)**, you can set the time scale under **Edit/Project Settings/Time/Time Scale**
