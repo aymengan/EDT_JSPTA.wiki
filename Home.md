@@ -7,15 +7,6 @@ Code for "Experimental Digital Twin for Job Shops with Transportation Agents" Re
    <img src="https://github.com/aymengan/EDT_JSPTA/blob/main/media/Movable%20Camera%20(2).PNG"/>
 </p>
 
-##### Contents  
-- [Introduction](#intro)  
-- [Installation](#install)
-- [Usage](#usage)
-- [Design and Customization](#dc)
-   
-
-<a name="intro"/>
-
 ## Introduction
 Production scheduling in multi-stage manufacturing environments is subject to combinatorial optimization problems, such as the Job Shop Problem (JSP). The transportation of materials when assigned to mobile agents, such as Automated Guided Vehicles (AGVs), results in a Job Shop Problem with Transportation Agents (JSPTA). The transportation tasks require routing the AGVs within the physical space of the production environment. Efficient scheduling of production and material flow is thus crucial to enable flexible manufacturing systems.
 
@@ -28,5 +19,3 @@ With a focus on the makespan, our findings reveal that the neural combinatorial 
 <p align="center">
    <img src="https://github.com/aymengan/EDT_JSPTA/blob/main/media/Layout%203.gif" width="600" height="340"/>
 </p>
-
-<a name="install"/>
