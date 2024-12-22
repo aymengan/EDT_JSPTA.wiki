@@ -1,3 +1,8 @@
+This repository contains an Experimental Digital Twin (EDT) of a Job Shop with Transportation Agents (JSPTA) present in flexible manufacturing systems. Prior knowledge of the use of Unity is recommended.
+The following software is required:
+- [Unity Editor 2021.3.9f1](https://unity.com/)
+- [Unity ML-Agents Toolkit](https://github.com/Unity-Technologies/ml-agents)
+
 # Unity
 * Unity is used as a simulation environment for our project.
 * Download the [Unity Hub](https://unity.com/de/unity-hub) and open the **Environment** folder using it. The **Unity Hub** will automatically recommend you a suggested version and guide you toward a successful installation.
