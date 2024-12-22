@@ -1,3 +1,4 @@
+* **TODO: Add setting seed**
 * Currently, evaluating a layout is only supported using the Unity editor
 * Typically, you want to evaluate using a time scale of **1**
 * When using a time scale of **1**, **NavMesh** can and should be used instead of our manual position updates, performed when **training mode** is enabled. For that reason, ensure that the **training mode** is disabled.
