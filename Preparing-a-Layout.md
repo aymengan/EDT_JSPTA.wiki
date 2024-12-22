@@ -13,3 +13,5 @@ It is recommended to always follow these steps before training or evaluating on 
 * Keep in mind, that if you train using higher timescales we cannot use **NavMesh** directly for position updates anymore. Instead, we have to take the  **NavMesh** path and update the position according to the path and the time that has passed manually. To do that, you have to enable **Training Mode** under **FASinfo** for **_every_ FAS layout**.
 
 ![Training mode](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20training%20mode.png)
+
+* Alternatively, you can also pass the time scale as a parameter. However, don't forget to manually enable **Training Mode**, whenever you are using a timescale **(>1)**.
