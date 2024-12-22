@@ -1,3 +1,4 @@
+**TODO: Add setting seed**
 # Configuring the Training parameters
 * We recommend defining all training and simulation parameters in the file _configuration.yaml_
 * For each performed training run, the configuration file is present in the repository under **todo**
