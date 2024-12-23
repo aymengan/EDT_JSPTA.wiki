@@ -29,6 +29,12 @@
 
 Each of the 25 FAS game objects was set to the same job and machine seed in our experiment setting.
 
+* You should also ensure that no solver options are set, you use the GPU for training, the behaviour type is set to Default. Additonally, you should also ensure that no model, respectively brain, is present in the vehicle game objects. The following picture illustrates that:
+
+<p align="center">
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/prepare%20training.png"/>
+</p>
+
 # Configuring the Training parameters
 * We recommend defining all training and simulation parameters in the file _configuration.yaml_
 * For each performed training run, the configuration files are present in the repository
