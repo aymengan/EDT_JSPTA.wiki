@@ -53,15 +53,12 @@ Each of the 25 FAS game objects was set to the same job and machine seed in our 
 * The parameters **env_path** and **num_envs** must be set when training using a cluster.
 * We recommend to activate the **no graphics** option to increase the speed of training
 * In our experiment setting, we set the parameter **num_envs** to 4. This means that four rollout threads are running in parallel. Since each process contains 25 duplicated FAS game objects, we effectively train on 100 shop floors in parallel.
-* Build a binary of the Unity Scene for your target system under **File/Build Settings**. We recommend compiling a dedicated server binary. Ensure that only the scene included in the build matches the scene you want to be included and is not listed there from previous builds. You can add the currently opened scene using the **Add Open Scenes** button. The following picture indicates this, where the greenly marked areas indicate the areas which depict or influence which scene is included in the build.
+* Build a binary of the Unity Scene for your target system under **File/Build Settings**. We recommend compiling a dedicated server binary. Ensure that only the scene included in the build matches the scene you want to be included and is not listed there from previous builds. You can add the currently opened scene using the **Add Open Scenes** button. The following picture indicates this, where the greenly marked areas indicate the area depicts or influences which scene is included in the build.
 
 <p align="center">
    <img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/build%20executable.png"/>
 </p>
 
 * Ensure that you have a Python environment set up where mlagents-learn is installed.
-* Run e.g. ```mlagents-learn ./configuration.yaml" --run-id sample_JSPTA --time-scale 10```. You can decide by yourself which parameters you want to pass manually and which you want fo fix in the configuration file. The file configuration.yaml contains also all training hyperparameters
-* Reference the binary in the configuration file or pass id as an parameter to mlagents-learn
-* We recommend using the no-graphics when training on the cluster
-* Click on play within the Unity Editor. You can now observe the training status. The outputted link allows you to track the training progress live using Tensorboard
-* You have to run **Tensorboard** in the folder where the **Tensorboard** event files are
+* Run e.g. ```mlagents-learn "./configuration.yaml" --run-id sample_JSPTA --env="./path_to_executable" --no-graphics --num-envs 4 --time-scale 10```. You can decide by yourself which parameters you want to pass manually and which you want to fix in the configuration file. The file configuration.yaml also contains all training hyperparameters.
+* You have to reference the previously built binary either in the configuration file or as a parameter passed to mlagents-learn as indicated above.
