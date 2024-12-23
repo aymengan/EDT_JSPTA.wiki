@@ -31,6 +31,8 @@
 
 ![Set inference](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20inference.png)
 
+Ensure that you have inserted the corresponding trained policy network, also called brain in unity, to each AGV game object for each FAS game object.
+
 * For heuristics like SPT and LPT
 
 ![Set heuristics](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20heuristics.png)
