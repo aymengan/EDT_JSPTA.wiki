@@ -1,22 +1,13 @@
-**TODO: Add setting seed**
-Training agents can be easily done using Unity ML-Agents Toolkit. The original configuration file "configuration.yaml" used to train all our agents is included within the repository. To do so follow the next steps:
-1. Setup your python environment with a working version of [Unity ML-Agents Toolkit](https://github.com/Unity-Technologies/ml-agents)
-2. Open the python command line
-3. Run ```mlagents-learn "./configuration.yaml" --run-id sample_JSPTA --time-scale 10```
-4. Once ML-agents is ready, click the play button within the environment
-
-We recommend creating an executable and training with no graphics to increase the speed of training and the number of environments that can run in parallel. Within our work we used 4 environments running in parallel with each containing 25 copies of the JSPTA EDT. A sample training environment is shown in the next figure.
-
-<p align="center">
-   <img src="https://github.com/aymengan/EDT_JSPTA/blob/main/media/Training_Env.PNG"/>
-</p>
-
-The resulting training command will look something like this:
-```
-mlagents-learn "./configuration.yaml" --run-id sample_JSPTA --env="./path_to_executable" --no-graphics --num-envs 4 --time-scale 10
-```
-
-To recreate the whole set of experiments performed within the original work, the JSPTA configurations must be recreated. To do so refer to the next section [Design and Customization](#dc) and the Layouts folder of this repository. Additionally, the 5 JSP instances used within the paper were created using the following job seed - machine seed pair:
+# Introduction
+* Open a JSPTR configuration of your choice. A JSPTR configuration is determined by the number of jobs, workstations, vehicles, geofences and its placement in the scene. For each JSPTR configuration a Unity scene file exists. We will also equivalently call it a layout.
+* We typically denote characteristics of a JSPTR configuration in the formation n x m x k, where n denotes the number of jobs, m dneotes the number of machines and k denotes the number of vehicles.
+* The scenes used for training have a "T" appended. Exemplarily for the 6x3x2 layout, 6x3x2_T references the scene used for training. However, 6x3x2 references the scene used for evaluation. Abbreviations like L1, L2 at the end are used to distinguish different placements of the workstations, machines, vehicles or geofences and are used to distinguish different layouts with the same number of jobs, machines and workstations.
+* Ensure that you have followed the [layout preparation process](https://github.com/aymengan/EDT_JSPTA/wiki/Preparing-a-Layout), especially if you have designed a custom layout
+* Training agents can be easily done using [Unity ML-Agents Toolkit](https://unity-technologies.github.io/ml-agents/). The original configuration file "configuration.yaml" used to train all our agents is included within the repository for each JSPTR configuration.
+* Duplicate the number of flexible assembly shops (FAS) layouts and set the seeds, i.e. the job and machine seed, for each FAS game object.
+* We call a job and machine seed pair an instance.
+* To recreate the whole set of experiments performed within the original work, the JSPTA configurations must be recreated. Alternatively, you can just open the scene files we used that are contained in this repository.
+* We have evaluated on JSP instances that were created using the following job seed - machine seed pair:
 
 - Instance 0 (I.0): 0 - 50
 - Instance 1 (I.1): 100 - 150
@@ -24,10 +15,25 @@ To recreate the whole set of experiments performed within the original work, the
 - Instance 3 (I.3): 300 - 350
 - Instance 4 (I.4): 400 - 450
 
+* A more detailed view on our experiment setting, can be found in the paper. We have decided to train and evaluate on the same JSPT instances. This means, for every instance, a trained policy exist that was then used to evaluate on the same instance. To increase training speed, we have duplicated to 25 FAS layouts in order to sample more data in parallel in a shorter time frame. This can be observed in the following picture:
+
+<p align="center">
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/main/media/Training_Env.PNG"/>
+</p>
+
+* **Hint:** During training, you typically want log the generated JSPTR Taillard instances but not the observed makespans. You can configure it in the following way
+
+<p align="center">
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20logging%20training.png"/>
+</p>
+
+In our experiment setting, each of the 25 FAS game objects were set to the same job and machine seed.
+
 # Configuring the Training parameters
 * We recommend defining all training and simulation parameters in the file _configuration.yaml_
-* For each performed training run, the configuration file is present in the repository under **todo**
+* For each performed training run, the configuration files are present in the repository
 * For understanding the meaning behind each parameter, you can consider this [overview](https://unity-technologies.github.io/ml-agents/Training-Configuration-File/)
+*
 
 # Training a Layout using the Unity Editor
 
@@ -36,8 +42,11 @@ To recreate the whole set of experiments performed within the original work, the
 * Click on play within the Unity Editor. You can now observe the training status. The outputted link allows you to track the training progress live using **Tensorboard**
 * All data can be found in the results subfolder (out of the folder where **mlagents-learn** was ran
 
+
 # Training a Layout using the Cluster
 
+* no graphics to increase the speed of training
+* 4 environments running in parallel with each containing 25 copies of the JSPTA EDT
 * Build a binary of the Unity Scene. We recommend compiling a dedicated server binary
 * Ensure that you have a Python environment set up where mlagents-learn is installed.
 * Run e.g. mlagents-learn "./configuration.yaml" --run-id sample_JSPTA --time-scale 10. You can decide by yourself which parameters you want to pass manually and which you want fo fix in the configuration file. configuration.yaml contains also all training hyperparameters
