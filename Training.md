@@ -38,7 +38,13 @@ In our experiment setting, each of the 25 FAS game objects were set to the same 
 
 * Ensure that you have a Python environment set up where **mlagents-learn** is installed.
 * Run, e.g., _mlagents-learn "configuration.yaml" --run-id sample_JSPTA --time-scale 10_. You can decide by yourself which parameters you want to pass manually and which you want to fix in the configuration file. The configuration file _configuration.yaml_ also contains all training hyperparameters
-* Click on play within the Unity Editor. You can now observe the training status. The outputted link allows you to track the training progress live using **Tensorboard**
+* The parameters **env_path** and **num_envs** must not be set when training using the Unity editor.
+* Click on play within the Unity Editor. You can now observe the training status. The output link lets you track the training progress live using **Tensorboard**.
+
+<p align="center">
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/train%20editor%20start.png"/>
+</p>
+
 * All data can be found in the results subfolder (out of the folder where **mlagents-learn** was ran
 
 
