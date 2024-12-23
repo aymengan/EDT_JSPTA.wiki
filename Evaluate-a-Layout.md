@@ -25,13 +25,11 @@
 
 ![Set logging](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20logging.png)
 
-* Within each FAS layout, and for each AGV, ensure that you have set the right parameters.
+* Within each FAS layout, and for each AGV, ensure that you have set the right parameters. For inference, you also have to ensure that you have inserted the corresponding trained policy network, also called brain in unity, into each AGV game object for each FAS game object.
 
 * For inference:
 
 ![Set inference](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20inference.png)
-
-Ensure that you have inserted the corresponding trained policy network, also called brain in unity, to each AGV game object for each FAS game object.
 
 * For heuristics like SPT and LPT
 
