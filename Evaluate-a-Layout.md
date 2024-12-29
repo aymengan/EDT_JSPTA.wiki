@@ -34,6 +34,8 @@ Ensure that you have followed the [layout preparation process](https://github.co
 A more detailed view of our experiment setting can be found in the paper. We have decided to train and evaluate on the same JSPT instances. This means, for each of the 5 instances, a trained policy exists that was then used to evaluate on the same instance. To reproduce our evaluation approach, duplicate to exactly 5 flexible assembly shop (FAS) game objects, i.e. one game object for each evaluation instance. Ensure that each FAS game object is assigned exactly one instance by setting the **job seed** and **machine seed** properties in the FAS game object.
 
 # Evaluation
+
+## Preparation
 * Ensure that you have followed the [layout preparation process](https://github.com/aymengan/EDT_JSPTA/wiki/Preparing-a-Layout), especially if you have designed a custom layout
 * Typically, you want to evaluate using a time scale of **1**
 * When using a time scale of **1**, **NavMesh** can and should be used instead of our manual position updates, performed when **training mode** is enabled. For that reason, ensure that the **training mode** is disabled.
