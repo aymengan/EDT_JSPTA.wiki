@@ -38,6 +38,10 @@ A more detailed view of our experiment setting can be found in the paper. We hav
    <img src="https://github.com/aymengan/EDT_JSPTA/blob/main/media/Training_Env.PNG"/>
 </p>
 
+<p align="center">
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/training%20-%20set%20seeds%20-%20instance%200.png"/>
+</p>
+
 ### Logging Configuration
 - During training, log only the generated JSPTR Taillard instances—not the observed makespans.
 
