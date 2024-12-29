@@ -1,6 +1,6 @@
 It is recommended to always follow these steps before training or evaluating on a JSPTR configuration:
 
-* Set the speed of the AGVs in the **FASInfo** script of the **FAS** game object. Don’t set them in the AGV game objects. This will have no effect. All AGVs get the speed value from **FASinfo** centrally, to avoid having to set the same value for every AGV repeatedly … Every global setting in **FASinfo** takes priority over every local setting.
+* Set the speed of the AGVs in the **FASInfo** script of the **FAS** game object. Don’t set it in the AGV game objects. This will have no effect. All AGVs get the speed value from **FASinfo** centrally, to avoid having to set the same value for every AGV repeatedly … Every global setting in **FASinfo** takes priority over every local setting.
 
 ![Set speed macontroller](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/macontroller%20configure%20speed.png)
 
