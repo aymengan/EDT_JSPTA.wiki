@@ -68,3 +68,136 @@ Each of the 25 FAS game objects was set to the same job and machine seed in our 
 * Ensure that you have a Python environment set up where mlagents-learn is installed.
 * Run e.g. ```mlagents-learn "./configuration.yaml" --run-id sample_JSPTA --env="./path_to_executable" --no-graphics --num-envs 4 --time-scale 10```. You can decide by yourself which parameters you want to pass manually and which you want to fix in the configuration file. The file configuration.yaml also contains all training hyperparameters.
 * You have to reference the previously built binary either in the configuration file or as a parameter passed to mlagents-learn as indicated above.
+
+
+# NEW
+
+# Introduction
+
+## Overview
+A JSPTR configuration is defined by the number of jobs, workstations, vehicles, geofences, and their placement in the scene. Each JSPTR configuration corresponds to a Unity scene file, also referred to as a **layout**.
+
+### Configuration Naming Convention
+- Characteristics of a JSPTR configuration are typically denoted as **n x m x k**, where:
+  - **n**: Number of jobs
+  - **m**: Number of machines
+  - **k**: Number of vehicles
+
+### Scene Variations
+- Training scenes have a **"T"** appended to the layout name. For example:
+  - **6x3x2_T**: Used for training
+  - **6x3x2**: Used for evaluation
+- Variants of layouts with the same configuration (e.g., different placements of objects) are distinguished with abbreviations like **L1** or **L2**.
+
+### Preparation Requirements
+- Follow the [layout preparation process](https://github.com/aymengan/EDT_JSPTA/wiki/Preparing-a-Layout) if designing a custom layout.
+- Use the [Unity ML-Agents Toolkit](https://unity-technologies.github.io/ml-agents/) for training.
+- Each configuration includes a predefined **configuration.yaml** file for training agents.
+
+## Instances and Seeds
+- Flexible assembly shop (FAS) layouts are duplicated, and seeds for jobs and machines are assigned.
+- A job and machine seed pair is called an **instance**.
+
+### Seed Pairs
+- **Instance 0 (I.0):** 0 - 50
+- **Instance 1 (I.1):** 100 - 150
+- **Instance 2 (I.2):** 200 - 250
+- **Instance 3 (I.3):** 300 - 350
+- **Instance 4 (I.4):** 400 - 450
+
+For consistency, training and evaluation use the same JSPTR instances. To speed up training, 25 FAS layouts are duplicated, enabling parallel sampling. 
+
+<p align="center">
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/main/media/Training_Env.PNG"/>
+</p>
+
+### Logging Configuration
+- During training, log only the generated JSPTR Taillard instances—not the observed makespans.
+
+<p align="center">
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20logging%20training.png"/>
+</p>
+
+### Important Notes
+- Ensure no solver options are set.
+- Use GPU for training.
+- Behavior type should be set to **Default**.
+- Vehicle game objects should have no models or brains assigned.
+
+<p align="center">
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/prepare%20training.png"/>
+</p>
+
+# Configuring Training Parameters
+
+### Configuration File
+- Define training and simulation parameters in **configuration.yaml**.
+- Repository includes configuration files for each training run.
+- Refer to this [overview](https://unity-technologies.github.io/ml-agents/Training-Configuration-File/) for parameter explanations.
+
+# Training a Layout Using the Unity Editor
+
+### Setup
+1. Ensure **mlagents-learn** is installed in your Python environment.
+2. Run the command:
+```mlagents-learn configuration.yaml --run-id sample_JSPTA --time-scale 10```
+Adjust parameters as needed in the command or configuration file.
+3. Leave **env_path** and **num_envs** unset for Unity Editor training.
+4. Click **Play** in the Unity Editor to observe training progress. Use **Tensorboard** to monitor logs live.
+
+<p align="center">
+<img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/train%20editor%20start.png"/>
+</p>
+
+- All data is saved in the **results** subfolder relative to the command execution path.
+
+# Training a Layout Using a Cluster
+
+### Setup for Cluster Training
+1. Set **env_path** and **num_envs** parameters.
+2. Enable **no graphics** for faster training.
+3. Set **num_envs** to 4 for parallel rollout threads (training on 100 shop floors simultaneously with 25 FAS game objects each).
+
+### Building a Binary
+- Under **File/Build Settings**, compile a dedicated server binary.
+- Include only the required scene in the build by adding it via **Add Open Scenes**.
+
+<p align="center">
+<img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/build%20executable.png"/>
+</p>
+
+### Running Training
+1. Ensure **mlagents-learn** is installed.
+2. Execute:
+```
+
+Adjust parameters as needed in the command or configuration file.
+3. Leave **env_path** and **num_envs** unset for Unity Editor training.
+4. Click **Play** in the Unity Editor to observe training progress. Use **Tensorboard** to monitor logs live.
+
+<p align="center">
+<img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/train%20editor%20start.png"/>
+</p>
+
+- All data is saved in the **results** subfolder relative to the command execution path.
+
+# Training a Layout Using a Cluster
+
+### Setup for Cluster Training
+1. Set **env_path** and **num_envs** parameters.
+2. Enable **no graphics** for faster training.
+3. Set **num_envs** to 4 for parallel rollout threads (training on 100 shop floors simultaneously with 25 FAS game objects each).
+
+### Building a Binary
+- Under **File/Build Settings**, compile a dedicated server binary.
+- Include only the required scene in the build by adding it via **Add Open Scenes**.
+
+<p align="center">
+<img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/build%20executable.png"/>
+</p>
+
+### Running Training
+1. Ensure **mlagents-learn** is installed.
+2. Execute:
+```mlagents-learn "./configuration.yaml" --run-id sample_JSPTA --env="./path_to_executable" --no-graphics --num-envs 4 --time-scale 10```
+3. Reference the compiled binary in the configuration file or as a parameter in the command above.
