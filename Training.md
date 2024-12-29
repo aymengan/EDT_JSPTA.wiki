@@ -69,9 +69,7 @@ Each of the 25 FAS game objects was set to the same job and machine seed in our 
 * Run e.g. ```mlagents-learn "./configuration.yaml" --run-id sample_JSPTA --env="./path_to_executable" --no-graphics --num-envs 4 --time-scale 10```. You can decide by yourself which parameters you want to pass manually and which you want to fix in the configuration file. The file configuration.yaml also contains all training hyperparameters.
 * You have to reference the previously built binary either in the configuration file or as a parameter passed to mlagents-learn as indicated above.
 
-
 # NEW
-
 # Introduction
 
 ## Overview
@@ -141,36 +139,6 @@ For consistency, training and evaluation use the same JSPTR instances. To speed 
 1. Ensure **mlagents-learn** is installed in your Python environment.
 2. Run the command:
 ```mlagents-learn configuration.yaml --run-id sample_JSPTA --time-scale 10```
-Adjust parameters as needed in the command or configuration file.
-3. Leave **env_path** and **num_envs** unset for Unity Editor training.
-4. Click **Play** in the Unity Editor to observe training progress. Use **Tensorboard** to monitor logs live.
-
-<p align="center">
-<img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/train%20editor%20start.png"/>
-</p>
-
-- All data is saved in the **results** subfolder relative to the command execution path.
-
-# Training a Layout Using a Cluster
-
-### Setup for Cluster Training
-1. Set **env_path** and **num_envs** parameters.
-2. Enable **no graphics** for faster training.
-3. Set **num_envs** to 4 for parallel rollout threads (training on 100 shop floors simultaneously with 25 FAS game objects each).
-
-### Building a Binary
-- Under **File/Build Settings**, compile a dedicated server binary.
-- Include only the required scene in the build by adding it via **Add Open Scenes**.
-
-<p align="center">
-<img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/build%20executable.png"/>
-</p>
-
-### Running Training
-1. Ensure **mlagents-learn** is installed.
-2. Execute:
-```
-
 Adjust parameters as needed in the command or configuration file.
 3. Leave **env_path** and **num_envs** unset for Unity Editor training.
 4. Click **Play** in the Unity Editor to observe training progress. Use **Tensorboard** to monitor logs live.
