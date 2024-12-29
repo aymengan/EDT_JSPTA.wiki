@@ -31,25 +31,7 @@ Ensure that you have followed the [layout preparation process](https://github.co
 - **Instance 3 (I.3):** 300 - 350
 - **Instance 4 (I.4):** 400 - 450
 
-A more detailed view of our experiment setting can be found in the paper. We have decided to train and evaluate on the same JSPT instances. This means, for each of the 5 instances, a trained policy exists that was then used to evaluate on the same instance. To increase training speed, we have duplicated 25 FAS layouts, all over the same instance, to sample more data in parallel in a shorter time frame. This can be observed in the following picture:
-
-# Introductionnew2
-* Open a JSPTR configuration of your choice. A JSPTR configuration is determined by the number of jobs, workstations, vehicles, geofences, and their placement in the scene. For each JSPTR configuration, a Unity scene file exists. We will also equivalently call it a layout.
-* We typically denote characteristics of a JSPTR configuration in the formation n x m x k, where n denotes the number of jobs, m denotes the number of machines, and k represents the number of vehicles.
-* The scenes used for training have a "T" appended. Exemplarily, for the 6x3x2 layout, 6x3x2_T references the scene used for training. However, 6x3x2 references the scene used for evaluation. Abbreviations like L1 or L2 at the end are used to distinguish different placements of the workstations, machines, vehicles, or geofences and are used to distinguish different layouts with the same number of jobs, machines, and workstations.
-* Duplicate the number of flexible assembly shops (FAS) layouts and set the seeds for each FAS game object, i.e., the job and machine seed.
-* We call a job and machine seed pair an instance.
-* To recreate the whole set of experiments performed within the original work, the JSPTA configurations must be recreated. Alternatively, you can just open the scene files we used that are contained in this repository.
-* We have evaluated on JSP instances that were created using the following job seed - machine seed pair:
-
-- Instance 0 (I.0): 0 - 50
-- Instance 1 (I.1): 100 - 150
-- Instance 2 (I.2): 200 - 250
-- Instance 3 (I.3): 300 - 350
-- Instance 4 (I.4): 400 - 450
-
-* A more detailed view of our experiment setting can be found in the paper. We have decided to train and evaluate on the same JSPT instances. This means, for every instance, a trained policy exists that was then used to evaluate on the same instance. Thus, in the scene files that were used for evaluation, five different FAS game objects exist, where each FAS game object is set to one unique seed pair.
-
+A more detailed view of our experiment setting can be found in the paper. We have decided to train and evaluate on the same JSPT instances. This means, for each of the 5 instances, a trained policy exists that was then used to evaluate on the same instance. To reproduce our evaluation approach, duplicate to exactly 5 flexible assembly shop (FAS) game objects, i.e. one game object for each evaluation instance. Ensure that each FAS game object is assigned exactly one instance by setting the **job seed** and **machine seed** properties in the FAS game object.
 
 # Evaluation
 * Ensure that you have followed the [layout preparation process](https://github.com/aymengan/EDT_JSPTA/wiki/Preparing-a-Layout), especially if you have designed a custom layout
