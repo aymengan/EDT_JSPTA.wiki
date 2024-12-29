@@ -1,4 +1,39 @@
-# Introduction
+
+## Overview
+A JSPTR configuration is defined by the number of jobs, workstations, vehicles, geofences, and their placement in the scene. Each JSPTR configuration corresponds to a Unity scene file, also referred to as a **layout**.
+
+### Configuration Naming Convention
+- Characteristics of a JSPTR configuration are typically denoted as **n x m x k**, where:
+  - **n**: Number of jobs
+  - **m**: Number of machines
+  - **k**: Number of vehicles
+
+### Scene Variations
+- Training scenes have a **"T"** appended to the layout name. For example:
+  - **6x3x2_T**: Used for training
+  - **6x3x2**: Used for evaluation
+- Variants of layouts with the same configuration (e.g., different placements of objects) are distinguished with abbreviations like **L1** or **L2**.
+
+### Preparation Requirements
+Ensure that you have followed the [layout preparation process](https://github.com/aymengan/EDT_JSPTA/wiki/Preparing-a-Layout), especially if you have designed a custom layout
+* Training agents can be easily done using [Unity ML-Agents Toolkit](https://unity-technologies.github.io/ml-agents/). The original configuration file "configuration.yaml" used to train all our agents is included within the repository for each JSPTR configuration.
+- Duplicate the number of flexible assembly shops (FAS) layouts and set the seeds for each FAS game object, i.e., the job and machine seed.
+
+## Instances and Seeds
+- When flexible assembly shop (FAS) layouts are duplicated, seeds for jobs and machines are assigned.
+- A job and machine seed pair is called an **instance**.
+- We have evaluated on JSP instances that were created using the following job seed - machine seed pair:
+
+### Seed Pairs
+- **Instance 0 (I.0):** 0 - 50
+- **Instance 1 (I.1):** 100 - 150
+- **Instance 2 (I.2):** 200 - 250
+- **Instance 3 (I.3):** 300 - 350
+- **Instance 4 (I.4):** 400 - 450
+
+A more detailed view of our experiment setting can be found in the paper. We have decided to train and evaluate on the same JSPT instances. This means, for each of the 5 instances, a trained policy exists that was then used to evaluate on the same instance. To increase training speed, we have duplicated 25 FAS layouts, all over the same instance, to sample more data in parallel in a shorter time frame. This can be observed in the following picture:
+
+# Introductionnew2
 * Open a JSPTR configuration of your choice. A JSPTR configuration is determined by the number of jobs, workstations, vehicles, geofences, and their placement in the scene. For each JSPTR configuration, a Unity scene file exists. We will also equivalently call it a layout.
 * We typically denote characteristics of a JSPTR configuration in the formation n x m x k, where n denotes the number of jobs, m denotes the number of machines, and k represents the number of vehicles.
 * The scenes used for training have a "T" appended. Exemplarily, for the 6x3x2 layout, 6x3x2_T references the scene used for training. However, 6x3x2 references the scene used for evaluation. Abbreviations like L1 or L2 at the end are used to distinguish different placements of the workstations, machines, vehicles, or geofences and are used to distinguish different layouts with the same number of jobs, machines, and workstations.
