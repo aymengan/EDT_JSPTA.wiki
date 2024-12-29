@@ -38,7 +38,7 @@ A more detailed view of our experiment setting can be found in the paper. We hav
 * Typically, you want to evaluate using a time scale of **1**
 * When using a time scale of **1**, **NavMesh** can and should be used instead of our manual position updates, performed when **training mode** is enabled. For that reason, ensure that the **training mode** is disabled.
 * Currently, evaluating a layout is only supported using the Unity editor
-* Set the seed for each FAS game object. Additionally, you should enable **Print Makespan** and **Print Jobs** in order to log the the **makespan values** and the **Taillard JSPT instances**.
+* Set the seed for each FAS game object. Additionally, you should enable **Print Makespan** and **Print Jobs** in order to log the the **makespan values** and the **[Taillard](https://linkinghub.elsevier.com/retrieve/pii/037722179390182M) JSPT instances**.
 
 ![Set logging](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20logging.png)
 
