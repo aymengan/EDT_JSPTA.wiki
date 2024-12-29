@@ -112,3 +112,4 @@ Adjust parameters as needed in the command or alternatively in the configuration
 ```mlagents-learn "./configuration.yaml" --run-id sample_JSPTA --env="./path_to_executable" --no-graphics --num-envs 4 --time-scale 10```
 You can decide by yourself which parameters you want to pass manually and which you want to fix in the configuration file. The file configuration.yaml also contains all training hyperparameters.
 3. Reference the compiled binary in the configuration file or as a parameter in the command above.
+4. All data is saved in the results subfolder relative to the command execution path.
