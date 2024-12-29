@@ -20,3 +20,5 @@ The following software is required:
 import torch
 print(torch.cuda.is_available())
 ```
+
+* When you open the project in the Unity Editor for the first time, install the ML-Agents plugin using the Unity package manager.
