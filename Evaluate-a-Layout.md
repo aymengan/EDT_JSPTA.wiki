@@ -42,6 +42,8 @@ A more detailed view of our experiment setting can be found in the paper. We hav
 * Currently, evaluating a layout is only supported using the Unity editor
 * Set the seed for each FAS game object.
 
+![evaluation - set seeds](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/evaluation%20-%20set%20seeds.png)
+
 ### Logging Setup
 
 * Additionally, you should enable **Print Makespan** and **Print Jobs** in order to log the the **makespan values** and the **[Taillard](https://linkinghub.elsevier.com/retrieve/pii/037722179390182M) JSPT instances**.
