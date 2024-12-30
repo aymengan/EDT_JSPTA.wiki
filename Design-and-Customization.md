@@ -10,11 +10,11 @@ There are many predefined layouts available under **Assets/Scenes**, however, if
 
 ![Insert shop floor](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/Insert%20shop%20floor.gif)
 
+
 * The resizing of the dimensions of a game object can be performed in the following way:
 
 ![Resize shop floor](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/resize%20shop%20floor.gif)
 
-* They appear slightly above the ground in the air by default, that’s not an issue
 
 * Set the **Origin** game object in the **FASinfo** script to the **Origin** child game object of the **Shop Floor**.
 
@@ -28,7 +28,9 @@ There are many predefined layouts available under **Assets/Scenes**, however, if
 
 ![Insert geofences](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/insert%20geofences.gif)
 
-* Insert the Workstation child game objects of **FAS**, place them onto the ground, and scale them like you want them to be. The scaling of the workstations in **Sample JSPTA** provides good default values
+They should be placed slightly above the floor/ground. You may have to change the height as well. 
+
+* Insert the Workstation child game objects of **FAS**, place them onto (or slightly above) the ground, and scale them like you want them to be. The scaling of the workstations in **Sample JSPTA** provides good default values
 * For each workstation game object, set the ID value in the Workstation to an integer starting from 1
 * HINT: If you press **CONTROL + Shift** while simultaneously dragging the object towards the ground you will automatically stop once you hit the ground
 * Add a custom NavMesh Obstacle to the Workstations to set the distance with which the agents will try to avoid collisions with workstations. Within our work, we used a **2x4x1.5** Obstacle with the Carve option enabled, and our workstations were scaled to **0.5x0.3x0.5**.
