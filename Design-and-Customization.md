@@ -63,11 +63,7 @@ For each AGV, set the NavMesh properties for collison avoidance (quality, priori
 
 ![Configure RL agent](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/configure%20rl%20agent.png)
 
-* Bake the Mesh. You can click on **Window/AI/Navigation** on **Bake**
-
-![Bake mesh (first)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/bake%20mesh.png)
-
-Alternatively, you can click on the FAS game object and bake in the inspector
+* Bake the Mesh, you can click on the FAS game object and bake in the inspector.
 
 ![Bake mesh (second)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/bake%20mesh%202.png)
 
