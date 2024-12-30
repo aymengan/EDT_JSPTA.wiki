@@ -6,6 +6,11 @@ The following software is required:
 # Unity
 * Unity is used as a simulation environment for our project.
 * Download the [Unity Hub](https://unity.com/de/unity-hub) and open the **Environment** folder using it. The **Unity Hub** will automatically recommend you a suggested version and guide you toward a successful installation.
+* There will be compilation issues, since additional Unity packages must be downloaded inside the Editor. You can ignore them and open the project anyway. After installing the packages below, the errors will disappear.
+  - com.unity.ml-agents
+  - com.unity.feature.development
+  - com.unity.ai.navigation (might not be needed if you decide to work with a more recent Unity version)
+  - com.unity.recorder
 
 # Unity ML-Agents
 * To use Unity as a simulation environment for training Reinforcement Learning (RL) agents, the installation of the Python package **_mlagents-learn_** is required. The Python package **_mlagents-learn_** processes the state-action-reward-state information and trains a policy that, given a state, maximizes the estimated cumulated reward over time.
