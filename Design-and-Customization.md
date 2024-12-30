@@ -28,11 +28,13 @@ There are many predefined layouts available under **Assets/Scenes**, however, if
 
 ![Insert geofences](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/insert%20geofences.gif)
 
-They should be placed slightly above the floor/ground. You may have to change the height as well. 
+They should be placed on or slightly above the floor/ground. You may have to change the height as well.
+HINT: If you press **CONTROL + Shift** while simultaneously dragging the object towards the ground you will automatically stop once you are sufficiently near to the ground object.
+
 
 * Insert the Workstation child game objects of **FAS**, place them onto (or slightly above) the ground, and scale them like you want them to be. The scaling of the workstations in **Sample JSPTA** provides good default values
 * For each workstation game object, set the ID value in the Workstation to an integer starting from 1
-* HINT: If you press **CONTROL + Shift** while simultaneously dragging the object towards the ground you will automatically stop once you hit the ground
+* HINT: If you press **CONTROL + Shift** while simultaneously dragging the object towards the ground you will automatically stop once you are sufficiently near to the ground object.
 * Add a custom NavMesh Obstacle to the Workstations to set the distance with which the agents will try to avoid collisions with workstations. Within our work, we used a **2x4x1.5** Obstacle with the Carve option enabled, and our workstations were scaled to **0.5x0.3x0.5**.
  
 ![Add NavMesh obstacle workstation.png](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/workstation%20-%20add%20navmesh%20obstacle.png)
