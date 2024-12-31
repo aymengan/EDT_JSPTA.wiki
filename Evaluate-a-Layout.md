@@ -64,7 +64,7 @@ A more detailed view of our experiment setting can be found in the paper. We hav
 * Click on **Play** within the Unity Editor
 * You can observe the five environments in parallel, performing episodes on their respective Taillard JSPTR instance sampled using their unique seeds
 * The makespan results of the episodes are printed to the Unity console
-* After **>11 episodes** have been printed, you can again click on **Play** to terminate the evaluation process. In the following picture you can observe the progress for the instances I.0 - I.4. The first value is an index **i**, the value after the **,** indicates the makespan and the suffix indicates the corresponding instance using the **job seed (js)** and **machine seed (ms)**. Examplarily, you can observe in the following picture that the instance with the job seed 300 and machine seed 350 has 107,92 for the first episode.
+* After **>11 episodes** have been printed, you can again click on **Play** to terminate the evaluation process. In the following picture you can observe the progress for the instances I.0 - I.4. The first value is an index **i**, the value after the **,** indicates the makespan and the suffix indicates the corresponding instance using the **job seed (js)** and **machine seed (ms)**. Examplarily, you can observe in the following picture that the instance with the job seed 300 and machine seed 350 has 107,92 as a makespan for the first episode.
 ![evaluation - printed makespans](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/evaluation%20-%20printed%20makespans.png)
 
 # Results
