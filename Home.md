@@ -40,3 +40,7 @@ The environment comes with 2 implemented Priority Dispatching Rules (PDRs); Long
 </p>
 
 Note: when using Heuristics and manual control be sure to change the AGV GameObject Behavior Parameters:Behavior Type to "Heuristic Only"
+
+## Folder Structure
+
+
