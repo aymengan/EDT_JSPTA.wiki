@@ -18,6 +18,7 @@ A JSPTR configuration is defined by the number of jobs, workstations, vehicles, 
 Ensure that you have followed the [layout preparation process](https://github.com/aymengan/EDT_JSPTA/wiki/Preparing-a-Layout), especially if you have designed a custom layout
 * Training agents can be easily done using [Unity ML-Agents Toolkit](https://unity-technologies.github.io/ml-agents/). The original configuration file "configuration.yaml" used to train all our agents is included within the repository for each JSPTR configuration.
 - Duplicate the number of flexible assembly shops (FAS) layouts and set the seeds for each FAS game object, i.e., the job and machine seed. To reproduce our approach, consider the steps below. Don't forget to rebake the mesh as in the last step of the [layout design process](https://github.com/aymengan/EDT_JSPTA/wiki/Design-and-Customization), especially for every duplicated layout.
+- If you are using our scenes containing the layout templates (under **Assets/Scenes/Layouts**, you still have to rebake the mesh globally for every FAS game object
 
 ## Instances and Seeds
 - When flexible assembly shop (FAS) layouts are duplicated, seeds for jobs and machines are assigned.
