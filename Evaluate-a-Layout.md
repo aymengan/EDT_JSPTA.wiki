@@ -56,6 +56,8 @@ A more detailed view of our experiment setting can be found in the paper. We hav
 
 ![Set inference](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20inference.png)
 
+If you want to evaluate our trained models, the **results** folder in the root directory of the project contains the complete output after running the training pipeline for each layout. The models have also been copied to **Environment/Assets/Trained** to make them accessible inside Unity. From there, you can drag a model to the **Brain** field for every AGV and every FAS game object to evaluate them.
+
 ### Heuristics (SPT, LPT)
 
 ![Set heuristics](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20heuristics.png)
