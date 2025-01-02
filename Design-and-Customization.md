@@ -67,5 +67,4 @@ For each AGV, set the NavMesh properties for collison avoidance (quality, priori
 
 ![Bake mesh (second)](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/bake%20mesh%202.png)
 
-You have now successfully created a new layout. For reuse, it is recommended to save it as a **Scene**.
-
+You have now successfully created a new layout. For reuse, it is recommended to save it as a **Scene**. If you want to save time and want to design a layout with multiple **FAS** game objects, for example, having the same design but just slight deviations like the seed, you can duplicate the FAS game objects. However, you always have to clear and rebake the mesh on the duplicated layouts.
