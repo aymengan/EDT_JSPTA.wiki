@@ -4,7 +4,7 @@ It is recommended to always follow these steps before training or evaluating on 
 
 ![Set speed macontroller](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/macontroller%20configure%20speed.png)
 
-* Rebake the NavMesh globally and within each **FAS** game object as introduced in the last step of the [layout design process](https://github.com/aymengan/EDT_JSPTA/wiki/Design-and-Customization)
+* Rebake the NavMesh within each **FAS** game object as introduced in the last step of the [layout design process](https://github.com/aymengan/EDT_JSPTA/wiki/Design-and-Customization)
 
 * If you want to train faster using higher timescales **(>1)**, you can set the time scale under **Edit/Project Settings/Time/Time Scale**
 
