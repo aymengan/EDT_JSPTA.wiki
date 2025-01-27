@@ -37,7 +37,7 @@ Ensure that you have followed the [layout preparation process](https://github.co
 A more detailed view of our experiment setting can be found in the paper. We have decided to train and evaluate on the same JSPT instances. This means, for each of the 5 instances, a trained policy exists that was then used to evaluate on the same instance. To increase training speed, we have duplicated 25 FAS layouts, all over the same instance, to sample more data in parallel in a shorter time frame. This can be observed in the following picture:
 
 <p align="center">
-   <img src="https://github.com/aymengan/EDT_JSPTA/blob/main/media/Training_Env.PNG"/>
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/Training_Env.PNG"/>
 </p>
 
 **For instance 0:**
