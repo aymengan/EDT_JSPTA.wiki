@@ -43,24 +43,24 @@ A more detailed view of our experiment setting can be found in the paper. We hav
 * Currently, evaluating a layout is only supported using the Unity editor
 * Set the seed for each FAS game object.
 
-![evaluation - set seeds](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/evaluation%20-%20set%20seeds.png)
+![evaluation - set seeds](https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/evaluation%20-%20set%20seeds.png)
 
 ### Logging Setup
 
 * Additionally, you should enable **Print Makespan** and **Print Jobs** in order to log the the **makespan values** and the **[Taillard](https://linkinghub.elsevier.com/retrieve/pii/037722179390182M) JSPT instances**.
 
-![Set logging](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20logging.png)
+![Set logging](https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/set%20logging.png)
 
 ### Inference
 * Within each FAS layout, and for each AGV, ensure that you have set the right parameters. For inference, you also have to ensure that you have inserted the corresponding trained policy network, also called brain in unity, into each AGV game object for each FAS game object.
 
-![Set inference](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20inference.png)
+![Set inference](https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/set%20inference.png)
 
 If you want to evaluate our trained models, the **results** folder in the root directory of the project contains the complete output after running the training pipeline for each layout. The models have also been copied to **Environment/Assets/Trained** to make them accessible inside Unity. From there, you can drag a model to the **Model** field for every AGV and every FAS game object to evaluate them.
 
 ### Heuristics (SPT, LPT)
 
-![Set heuristics](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20heuristics.png)
+![Set heuristics](https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/set%20heuristics.png)
 
 ## Running Evaluation
 
@@ -68,7 +68,7 @@ If you want to evaluate our trained models, the **results** folder in the root d
 * You can observe the five environments in parallel, performing episodes on their respective Taillard JSPTR instance sampled using their unique seeds
 * The makespan results of the episodes are printed to the Unity console
 * After **>11 episodes** have been printed, you can again click on **Play** to terminate the evaluation process. In the following picture you can observe the progress for the instances I.0 - I.4. The first value is an index **i**, the value after the **,** indicates the makespan and the suffix indicates the corresponding instance using the **job seed (js)** and **machine seed (ms)**. Examplarily, you can observe in the following picture that the instance with the job seed 300 and machine seed 350 has 107,92 as a makespan for the first episode.
-![evaluation - printed makespans](https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/evaluation%20-%20printed%20makespans.png)
+![evaluation - printed makespans](https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/evaluation%20-%20printed%20makespans.png)
 
 # Results
 
