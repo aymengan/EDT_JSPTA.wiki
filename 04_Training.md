@@ -43,20 +43,20 @@ A more detailed view of our experiment setting can be found in the paper. We hav
 **For instance 0:**
 
 <p align="center">
-   <img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/training%20-%20set%20seeds%20-%20instance%200.png"/>
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/training%20-%20set%20seeds%20-%20instance%200.png"/>
 </p>
 
 **For instance 1:**
 
 <p align="center">
-   <img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/training%20-%20set%20seeds%20-%20instance%201.png"/>
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/training%20-%20set%20seeds%20-%20instance%201.png"/>
 </p>
 
 ### Logging Configuration
 - During training, log only the generated JSPTR Taillard instances—not the observed makespans.
 
 <p align="center">
-   <img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/set%20logging%20training.png"/>
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/set%20logging%20training.png"/>
 </p>
 
 ### Important Notes
@@ -66,7 +66,7 @@ A more detailed view of our experiment setting can be found in the paper. We hav
 - Vehicle game objects should have no models or brains assigned.
 
 <p align="center">
-   <img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/prepare%20training.png"/>
+   <img src="https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/prepare%20training.png"/>
 </p>
 
 # Configuring Training Parameters
@@ -87,7 +87,7 @@ Adjust parameters as needed in the command or alternatively in the configuration
 4. Click **Play** in the Unity Editor. The output link lets you track the training progress live using **Tensorboard**.
 
 <p align="center">
-<img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/train%20editor%20start.png"/>
+<img src="https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/train%20editor%20start.png"/>
 </p>
 
 - All data is saved in the **results** subfolder relative to the command execution path.
@@ -105,7 +105,7 @@ Adjust parameters as needed in the command or alternatively in the configuration
 - Ensure that no other Scenes from previous builds are present there. The following picture indicates this, where the greenly marked areas indicate the area depicts or influences which scene is included in the build.
 
 <p align="center">
-<img src="https://github.com/aymengan/EDT_JSPTA/blob/dev/docs/media/build%20executable.png"/>
+<img src="https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/build%20executable.png"/>
 </p>
 
 ### Running Training
