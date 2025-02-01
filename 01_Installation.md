@@ -11,6 +11,7 @@ The following software is required:
   - com.unity.feature.development
   - com.unity.ai.navigation (might not be needed if you decide to work with a more recent Unity version)
   - com.unity.recorder
+  - com.unity.visualscripting
 
 # Unity ML-Agents
 * To use Unity as a simulation environment for training Reinforcement Learning (RL) agents, the installation of the Python package **_mlagents-learn_** is required. The Python package **_mlagents-learn_** processes the state-action-reward-state information and trains a policy that, given a state, maximizes the estimated cumulated reward over time.
