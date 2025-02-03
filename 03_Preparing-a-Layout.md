@@ -16,4 +16,4 @@ It is recommended to always follow these steps before training or evaluating on 
 
 * Alternatively, you can also pass the time scale as a parameter. However, don't forget to manually enable **Training Mode**, whenever you are using a timescale **(>1)**.
 
-* If you are using multiple duplicated FAS layouts, make sure that all AGVs within a FAS layout share the same **Team Id**. However, agents belonging to different FAS layouts should have a different *Team Id*.
+* If you are using multiple duplicated FAS layouts, make sure that all AGVs within a FAS layout share the same **Team Id**. However, agents belonging to different FAS layouts should have a different **Team Id**.
