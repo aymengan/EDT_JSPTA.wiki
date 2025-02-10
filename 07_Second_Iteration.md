@@ -1,1 +1,1 @@
-WIP
+![Second Iteration Overview](https://github.com/aymengan/EDT_JSPTA/blob/main/docs/media/Second%20Iteration%20Overview.png)
