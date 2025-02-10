@@ -8,9 +8,10 @@ In the second iteration, several changes have been introduced; these are:
 - Setting several parameters centrally
 
 ### Masking
-No [Masking](https://unity-technologies.github.io/ml-agents/Learning-Environment-Design-Agents/#masking-discrete-actions) was used in the first iteration. Instead, whenever the policy network outputted an illegitimate action, e.g., a product, it was retriggered until a legitimate action was selected. Thus, the policy network had to learn which actions were permitted and which were not to maximize reward. However, if the masking option is enabled during training and evaluation, the permissible actions are passed to the policy network, allowing for better results and faster training convergence.
+No [masking](https://unity-technologies.github.io/ml-agents/Learning-Environment-Design-Agents/#masking-discrete-actions) was used in the first iteration. Instead, whenever the policy network outputted an illegitimate action, e.g., a product, it was retriggered until a legitimate action was selected. Thus, the policy network had to learn which actions were permitted and which were not to maximize reward. However, if the masking option is enabled during training and evaluation, the permissible actions are passed to the policy network, allowing for better results and faster training convergence.
 
-### Spec
+### Setting the amount of evaluation episodes
+In the first iteration, triggering the end of the evaluation process manually until enough samples had been generated was necessary. In the second iteration, the number of episodes to evaluate can be specified beforehand. Once the required number has been reached, the process terminates automatically.
 
 
 ### Setting parameters centrally
